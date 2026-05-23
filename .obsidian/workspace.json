@@ -185,6 +185,12 @@
   },
   "active": "6fdb4e685520bd1f",
   "lastOpenFiles": [
+    "README.md",
+    "LLMs-wiki-skills.md",
+    "LLMs-wiki-feedback-loop.md",
+    "LLMs-wiki-config.md",
+    "LLMs-wiki-basic.md",
+    "LLMs-wiki-MCP.md",
     "3-Output/2-Papers/drafts/git-commands-deepresearch-report.md",
     "3-Output/2-Papers/drafts/git-commands-deepresearch-report.md.tmp.5776.59aec9af3823",
     "2-Wiki/overview.md.tmp.5776.0c9243babdb1",
@@ -204,7 +210,6 @@
     "3-Output/2-Papers/drafts",
     "2-Wiki/comparisons/comparison-git-workflows.md",
     "3-Output/1-Slides/slides-git-intro.md",
-    "AGENTS.md",
-    "README.md"
+    "AGENTS.md"
   ]
 }
