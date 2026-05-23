@@ -12,6 +12,12 @@
 - [[git-merge-rebase]] — 合并与变基：merge vs rebase vs cherry-pick
 - [[git-remote]] — 远程协作：fetch/push/pull 协议与机制
 - [[git-internals]] — Git 内部原理：对象存储、引用、包文件
+- [[git-commands-daily]] — 日常命令深度指南：status/add/commit/log/diff/clean/grep
+- [[git-stash]] — 临时保存工作现场：stash 的全面用法
+- [[git-bisect-blame]] — Bug 定位与代码考古：bisect + blame
+- [[git-worktree]] — 多工作目录并行开发：worktree 的使用
+- [[git-config-hooks]] — Git 配置与钩子系统：config 层级 + hooks 自动化
+- [[git-submodules]] — 子仓库管理：submodule vs subtree
 
 ### GitLab DevOps
 - [[gitlab-ci-cd]] — GitLab CI/CD：Pipeline、Job、Stage 架构
