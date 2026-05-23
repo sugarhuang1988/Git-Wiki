@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(1-Raw/**)",
+      "Write(1-Raw/**)",
+      "Bash(git push:*--force*)",
+      "Bash(git reset:*--hard*)"
+    ],
+    "allow": [
+      "Read(**)",
+      "Edit(2-Wiki/**)",
+      "Write(2-Wiki/**)",
+      "Edit(3-Output/**)",
+      "Write(3-Output/**)",
+      "Edit(AGENTS.md)",
+      "Bash(git status:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}

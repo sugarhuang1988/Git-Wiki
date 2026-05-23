@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"E:/近期研究/LLMs-Wiki/Git-Wiki/1-Raw/{articles,papers,datas,assets}\")",
+      "Bash(mkdir -p \"E:/近期研究/LLMs-Wiki/Git-Wiki/2-Wiki/{concepts,entities,sources,comparisons}\")",
+      "Bash(mkdir -p \"E:/近期研究/LLMs-Wiki/Git-Wiki/3-Output/1-Slides\")",
+      "Bash(mkdir -p \"E:/近期研究/LLMs-Wiki/Git-Wiki/3-Output/2-Papers/{outlines,drafts,final}\")",
+      "Bash(mkdir -p \"E:/近期研究/LLMs-Wiki/Git-Wiki/.claude\")",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Output generated files
+*.html
+*.pdf
+*.pptx
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
